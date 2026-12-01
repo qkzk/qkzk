@@ -12,6 +12,14 @@ Licence 1 MIASHS à l'université de Lille
 
 ## 2026-2027
 
+## Visio du jeudi 3 décembre 
+
+- [Lien de la visio](https://meet.google.com/fqr-qjgk-szi)
+
+## Visio du mercredi 2 décembre
+
+- [Lien de la visio](https://meet.google.com/cow-qqzs-hym)
+
 ### Visio du jeudi 26 novembre : annulée
 
 - Désolé empêchement

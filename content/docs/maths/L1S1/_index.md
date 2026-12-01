@@ -8,6 +8,11 @@ bookCollapseSection: true
 
 ## 2026-2027 
 
+
+## Visio du mercredi 2 décembre
+
+- [Lien de la visio](https://meet.google.com/cow-qqzs-hym)
+
 ### Visio du mercredi 25 novembre
 
 - Séance de 16h45 : [Notes](./visio_2026_11_25_seance2_annotated.pdf) et [vidéo](https://youtu.be/wbCNHk0s6LU)
