@@ -13,6 +13,8 @@ bookCollapseSection: true
 
 - [Lien de la visio](https://meet.google.com/cow-qqzs-hym)
 
+**Attention : seulement une séance aujourd'hui : celle de 15h**
+
 ### Visio du mercredi 25 novembre
 
 - Séance de 16h45 : [Notes](./visio_2026_11_25_seance2_annotated.pdf) et [vidéo](https://youtu.be/wbCNHk0s6LU)
