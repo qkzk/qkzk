@@ -14,7 +14,7 @@ Licence 1 MIASHS à l'université de Lille
 
 ## Visio du jeudi 3 décembre 
 
-- [Lien de la visio](https://meet.google.com/fqr-qjgk-szi)
+- [Notes en pdf](./visio_14_2027_12_03_annotated.pdf) et [video](https://youtu.be/dIMIWd_Nj6I)
 
 ## Visio du mercredi 2 décembre
 
