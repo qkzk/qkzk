@@ -9,6 +9,10 @@ bookCollapseSection: true
 ## 2026-2027 
 
 
+## Visio du mercredi 9 décembre
+
+- [Lien de la visio](https://meet.google.com/nzn-ncdg-zpe)
+
 ### Visio du mercredi 2 décembre
 
 - Séance de 15h : [Notes](./visio_2026_12_02_seance1_annotated.pdf) et [vidéo](https://youtu.be/KyCG6CxI34Y)
