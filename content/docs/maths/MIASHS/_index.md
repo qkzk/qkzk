@@ -18,7 +18,7 @@ Licence 1 MIASHS à l'université de Lille
 
 ## Visio du mercredi 9 décembre
 
-- [Lien de la visio](https://meet.google.com/nzn-ncdg-zpe)
+- [Notes en pdf](./visio_15_2027_12_09_annotated.pdf) et [vidéo](https://youtu.be/AeYwpmDJqBM)
 
 ## Visio du jeudi 3 décembre 
 
