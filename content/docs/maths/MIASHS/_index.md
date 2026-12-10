@@ -14,7 +14,7 @@ Licence 1 MIASHS à l'université de Lille
 
 ## Visio du jeudi 10 décembre
 
-- [Lien de la visio](https://meet.google.com/pmm-kjtj-chj)
+- [Notes en pdf](./visio_16_2027_12_10_annotated.pdf) et [vidéo](https://youtu.be/UXq2o-NGWLc)
 
 ## Visio du mercredi 9 décembre
 
